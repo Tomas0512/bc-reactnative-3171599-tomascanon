@@ -1,31 +1,50 @@
-# Proyecto Semana 01 — Productora de Eventos
+🏛️ Proyecto Semanal – Core Components y Flexbox
+Bootcamp: bc-reactnative
+Semana: 01
+Estudiante: Tomas Cañón
 
-**Dominio:** Productora de Eventos
-**Entidad principal:** `Event`
+🎪 Dominio del Proyecto
+Sistema de Gestión de Eventos – Productora de Eventos
 
-## Descripción
+Este proyecto representa una app móvil para la gestión de eventos corporativos y sociales, desarrollada con React Native + Expo y TypeScript. Su propósito es modelar las entidades del dominio de una productora de eventos aplicando Core Components y Flexbox.
 
-App de pantalla única que muestra una lista de eventos usando Core Components y Flexbox. Cada tarjeta de evento muestra imagen, nombre, fecha, ubicación y estado.
+🎯 Objetivo
+Aplicar los fundamentos de React Native para:
 
-## Estructura del proyecto
+- Modelar la entidad Event con TypeScript
+- Renderizar tarjetas visuales con Image, Text y Pressable
+- Maquetar con Flexbox y StyleSheet.create
+- Mostrar datos mock del dominio
 
-```
+🧩 Entidades del Dominio
+🎪 Evento (Event)
+Representa un evento producido por la empresa.
+
+Campos: id, name, date, location, imageUri, status, description
+
+🏷️ Tipado del Dominio
+Se usa la interfaz Event con tipos explícitos.
+El campo status es un type union con valores:
+- upcoming | ongoing | completed | cancelled
+
+⚙️ Funcionalidades Implementadas
+- Visualización de 4 eventos en tarjetas
+- Imagen representativa por evento
+- Indicador visual de estado (próximo, finalizado, etc.)
+- Alerta con detalle del evento al pulsar la tarjeta
+
+📂 Estructura del Proyecto
 ├── App.tsx
 ├── app.json
 ├── package.json
 ├── tsconfig.json
+├── README.md
 └── src/
     ├── types/index.ts
     ├── data/mockData.ts
     ├── components/ItemCard.tsx
     └── screens/HomeScreen.tsx
-```
 
-## Requisitos cumplidos
-
-1. Pantalla principal con ScrollView y tarjetas de eventos
-2. Mínimo 4 tarjetas con datos de la productora
-3. Cada tarjeta muestra: imagen, nombre, fecha, ubicación y estado
-4. Header con el nombre del dominio
-5. Estilos con StyleSheet.create
-6. TypeScript con interfaces definidas
+▶️ Ejecución del Proyecto
+pnpm install
+pnpm start
